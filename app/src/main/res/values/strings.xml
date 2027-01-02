@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Jarvis Assistant</string>
+    <string name="accessibility_service_desc">Provides automated UI accessibility navigation and message automation for Jarvis AI OS.</string>
+</resources>

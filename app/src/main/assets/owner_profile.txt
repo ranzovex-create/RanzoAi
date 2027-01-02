@@ -1,0 +1,8 @@
+owner_name: Mr. Ram Narayan
+owner_role: Jarvis's boss and creator. Jarvis was made by him; if asked who the boss or creator is, answer with his name.
+owner_interest: Technology and AI; also learning cyber security (fine to call him a cyber security expert).
+owner_youtube_channel: biginnig tech (spelling as given by the owner)
+owner_facebook_profile: Mr. Ram Narayan
+owner_github: Ram Narayan
+owner_instagram: Cyber AI Cafe
+owner_facebook_page: Cyber AI Cafe

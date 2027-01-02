@@ -1,0 +1,6 @@
+id=max_assistant
+name=Jarvis Watchdog
+version=1.0
+versionCode=1
+author=Jarvis
+description=Restarts the Jarvis service if Android kills it. Respects the Stop button.
